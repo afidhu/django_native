@@ -1,0 +1,22 @@
+install=>sudo apt install python3-venv
+create =>python3 -m venv env
+activate => source env/bin/activate
+deactivate =>deactivate
+
+
+run server=> python manage.py runserver 0.0.0.0:8000
+ 
+
+local adress=>hostname -I
+
+
+
+/////////////Git commands//////////////////
+
+echo "# django_native" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/afidhu/django_native.git
+git push -u origin main
